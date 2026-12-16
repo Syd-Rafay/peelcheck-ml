@@ -1,0 +1,12 @@
+.git
+.venv
+.idea
+__pycache__
+*/__pycache__
+*.pyc
+ios
+frontend images
+code
+Banana Ripeness Detection Dataset
+report/~$*
+.DS_Store

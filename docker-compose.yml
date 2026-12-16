@@ -1,0 +1,7 @@
+services:
+  peelcheck:
+    build: .
+    ports:
+      - "8501:8501"
+    volumes:
+      - ./data/own:/app/data/own
