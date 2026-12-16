@@ -1,0 +1,279 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0D6D447C8DDF5E0EB0A71798 /* AboutSettingsView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95462C2A904D53E08272804C /* AboutSettingsView.swift */; };
+		272D159943FA5DC58481506D /* APIClient.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CA136825D87594D9F038992 /* APIClient.swift */; };
+		49841A8C9DE9530BA8B6EFBA /* HistoryView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CDBD9E63E87C5D2B99B029FB /* HistoryView.swift */; };
+		5433902E107F558CBB0B83A5 /* ScanFlowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 798D3BDDEF8552368689965A /* ScanFlowView.swift */; };
+		6FB60D732D6F5FC080546F53 /* OnDeviceClassifier.swift in Sources */ = {isa = PBXBuildFile; fileRef = C4771E8AF8DB5CBCA4B0BE07 /* OnDeviceClassifier.swift */; };
+		76BA14A88B8555C3861F3C9D /* PeelCheckCNN_WB.mlpackage in Resources */ = {isa = PBXBuildFile; fileRef = A99F2AAD9D315508AC99531F /* PeelCheckCNN_WB.mlpackage */; };
+		A0EE2CAFBB76575B82C3132D /* PeelCheckCNN.mlpackage in Resources */ = {isa = PBXBuildFile; fileRef = 7027B13EADB55F1494D2A189 /* PeelCheckCNN.mlpackage */; };
+		BFE4A50B573B542D9E8D0A3A /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = AD5D2C0487D95B04BFAA376F /* Models.swift */; };
+		C2FC1E10BD2059959C956F8E /* PeelCheckApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 20E673ED15B1527CBFBA6059 /* PeelCheckApp.swift */; };
+		CEC95E79EDA2541CAAF48839 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 23DE6E22B9DE50A4AF9264DC /* Assets.xcassets */; };
+		E7828B2E7BA45B2DB1D7BCE8 /* Components.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0591995CD34450C3AC234B37 /* Components.swift */; };
+		EFF77B714A385A1C98763C31 /* ImagePickers.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF27D53BB3CB5A2ABE5BB05F /* ImagePickers.swift */; };
+		71A38C65DF57507FA5E8A715 /* PeelCheckBaselines.json in Resources */ = {isa = PBXBuildFile; fileRef = 0E8216D7C3D154E8A05BE362 /* PeelCheckBaselines.json */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0591995CD34450C3AC234B37 /* Components.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Components.swift; sourceTree = "<group>"; };
+		0CA136825D87594D9F038992 /* APIClient.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = APIClient.swift; sourceTree = "<group>"; };
+		20E673ED15B1527CBFBA6059 /* PeelCheckApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PeelCheckApp.swift; sourceTree = "<group>"; };
+		23DE6E22B9DE50A4AF9264DC /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		6DB90FA9F6F4581F8EF565CE /* PeelCheck.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PeelCheck.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		7027B13EADB55F1494D2A189 /* PeelCheckCNN.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = folder.mlpackage; path = PeelCheckCNN.mlpackage; sourceTree = "<group>"; };
+		798D3BDDEF8552368689965A /* ScanFlowView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScanFlowView.swift; sourceTree = "<group>"; };
+		95462C2A904D53E08272804C /* AboutSettingsView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutSettingsView.swift; sourceTree = "<group>"; };
+		A99F2AAD9D315508AC99531F /* PeelCheckCNN_WB.mlpackage */ = {isa = PBXFileReference; lastKnownFileType = folder.mlpackage; path = PeelCheckCNN_WB.mlpackage; sourceTree = "<group>"; };
+		AD5D2C0487D95B04BFAA376F /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		AF27D53BB3CB5A2ABE5BB05F /* ImagePickers.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ImagePickers.swift; sourceTree = "<group>"; };
+		C4771E8AF8DB5CBCA4B0BE07 /* OnDeviceClassifier.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnDeviceClassifier.swift; sourceTree = "<group>"; };
+		CD953BE42B8C59D2B663C4F1 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		CDBD9E63E87C5D2B99B029FB /* HistoryView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HistoryView.swift; sourceTree = "<group>"; };
+		0E8216D7C3D154E8A05BE362 /* PeelCheckBaselines.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; path = PeelCheckBaselines.json; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		95F8517531345DCEAACFDDF4 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		9FF685275D7551DBB9558110 /* PeelCheck */ = {
+			isa = PBXGroup;
+			children = (
+				20E673ED15B1527CBFBA6059 /* PeelCheckApp.swift */,
+				AD5D2C0487D95B04BFAA376F /* Models.swift */,
+				0CA136825D87594D9F038992 /* APIClient.swift */,
+				C4771E8AF8DB5CBCA4B0BE07 /* OnDeviceClassifier.swift */,
+				0591995CD34450C3AC234B37 /* Components.swift */,
+				AF27D53BB3CB5A2ABE5BB05F /* ImagePickers.swift */,
+				798D3BDDEF8552368689965A /* ScanFlowView.swift */,
+				CDBD9E63E87C5D2B99B029FB /* HistoryView.swift */,
+				95462C2A904D53E08272804C /* AboutSettingsView.swift */,
+				7027B13EADB55F1494D2A189 /* PeelCheckCNN.mlpackage */,
+				A99F2AAD9D315508AC99531F /* PeelCheckCNN_WB.mlpackage */,
+				0E8216D7C3D154E8A05BE362 /* PeelCheckBaselines.json */,
+				23DE6E22B9DE50A4AF9264DC /* Assets.xcassets */,
+				CD953BE42B8C59D2B663C4F1 /* Info.plist */,
+			);
+			path = PeelCheck;
+			sourceTree = "<group>";
+		};
+		AD6A8AE17C9F553A8D44D74C /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				6DB90FA9F6F4581F8EF565CE /* PeelCheck.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		FDB7D38749B85347B40E8A2C = {
+			isa = PBXGroup;
+			children = (
+				9FF685275D7551DBB9558110 /* PeelCheck */,
+				AD6A8AE17C9F553A8D44D74C /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		2F21C41846295DF4B7233E3E /* PeelCheck */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 37C51A37DB8F5940B3EF191C /* Build configuration list for PBXNativeTarget "PeelCheck" */;
+			buildPhases = (
+				A060A2799F6B552198213389 /* Sources */,
+				95F8517531345DCEAACFDDF4 /* Frameworks */,
+				9523DF16AF045B1AA6AF031C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = PeelCheck;
+			productName = PeelCheck;
+			productReference = 6DB90FA9F6F4581F8EF565CE /* PeelCheck.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		D3506E01432A56DB8ADD15AA /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1520;
+				LastUpgradeCheck = 1520;
+				TargetAttributes = {
+					2F21C41846295DF4B7233E3E = {
+						CreatedOnToolsVersion = 15.2;
+					};
+				};
+			};
+			buildConfigurationList = EB401DFD8BAA55958249A46A /* Build configuration list for PBXProject "PeelCheck" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = FDB7D38749B85347B40E8A2C;
+			productRefGroup = AD6A8AE17C9F553A8D44D74C /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				2F21C41846295DF4B7233E3E /* PeelCheck */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		9523DF16AF045B1AA6AF031C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				CEC95E79EDA2541CAAF48839 /* Assets.xcassets in Resources */,
+				A0EE2CAFBB76575B82C3132D /* PeelCheckCNN.mlpackage in Resources */,
+				76BA14A88B8555C3861F3C9D /* PeelCheckCNN_WB.mlpackage in Resources */,
+				71A38C65DF57507FA5E8A715 /* PeelCheckBaselines.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		A060A2799F6B552198213389 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C2FC1E10BD2059959C956F8E /* PeelCheckApp.swift in Sources */,
+				BFE4A50B573B542D9E8D0A3A /* Models.swift in Sources */,
+				272D159943FA5DC58481506D /* APIClient.swift in Sources */,
+				6FB60D732D6F5FC080546F53 /* OnDeviceClassifier.swift in Sources */,
+				E7828B2E7BA45B2DB1D7BCE8 /* Components.swift in Sources */,
+				EFF77B714A385A1C98763C31 /* ImagePickers.swift in Sources */,
+				5433902E107F558CBB0B83A5 /* ScanFlowView.swift in Sources */,
+				49841A8C9DE9530BA8B6EFBA /* HistoryView.swift in Sources */,
+				0D6D447C8DDF5E0EB0A71798 /* AboutSettingsView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		11458932EEA5551496B7E856 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		235DB898739954C3A6023DA7 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+			};
+			name = Release;
+		};
+		470512AD3BA65959BCBBB6A6 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PeelCheck/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peelcheck.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Debug;
+		};
+		F13C7D51610D5E7CA74E74B9 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = PeelCheck/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 16.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.peelcheck.app;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = 1;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		37C51A37DB8F5940B3EF191C /* Build configuration list for PBXNativeTarget "PeelCheck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				470512AD3BA65959BCBBB6A6 /* Debug */,
+				F13C7D51610D5E7CA74E74B9 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		EB401DFD8BAA55958249A46A /* Build configuration list for PBXProject "PeelCheck" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				11458932EEA5551496B7E856 /* Debug */,
+				235DB898739954C3A6023DA7 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = D3506E01432A56DB8ADD15AA /* Project object */;
+}
